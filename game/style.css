@@ -1,0 +1,32 @@
+/* Nara and the Dark Beacon — page shell. The game itself is drawn on the canvas. */
+html, body {
+  margin: 0;
+  padding: 0;
+  background: #0d0b1e;
+  height: 100%;
+  font-family: Georgia, 'Times New Roman', serif;
+}
+
+#stage {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 12px;
+  box-sizing: border-box;
+}
+
+#game {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 10px;
+  box-shadow: 0 8px 40px rgba(0, 0, 0, 0.6);
+  cursor: default;
+}
+
+#hint {
+  color: #cfc9e8;
+  font-size: 14px;
+  text-align: center;
+  padding: 10px 6px 0;
+  line-height: 1.5;
+}
